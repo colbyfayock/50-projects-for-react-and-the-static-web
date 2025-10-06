@@ -10,6 +10,10 @@
 ### Tutorials
 
 * [What is Storybook and How Can I Use It to Create a Component Library in React?](https://www.freecodecamp.org/news/what-is-storybook-and-how-can-i-use-it-to-create-a-component-libary-in-react/) (freecodecamp.org)
+* [Building Design Systems with Storybook](https://storybook.js.org/tutorials/design-systems-for-developers/) (storybook.js.org)
+* [Creating and Publishing a React Component Library](https://dev.to/alexeagleson/how-to-create-and-publish-a-react-component-library-2oe) (dev.to)
+* [Component Testing with Storybook Test Runner](https://storybook.js.org/docs/react/writing-tests/test-runner) (storybook.js.org)
+* [Documenting Components with MDX in Storybook](https://storybook.js.org/docs/react/writing-docs/mdx) (storybook.js.org)
 
 ## Custom React Hook
 
@@ -23,6 +27,10 @@
 
 * [How to Create a Custom React Hook and Publish it to npm](https://www.freecodecamp.org/news/how-to-create-a-custom-react-hook-and-publish-it-to-npm/) (freecodecamp.org)
 * [Destructuring the Fundamentals of React Hooks](https://www.colbyfayock.com/2019/04/destructuring-the-fundamentals-of-react-hooks) (colbyfayock.com)
+* [Building Custom Hooks for Data Fetching](https://kentcdodds.com/blog/how-to-use-react-context-effectively) (kentcdodds.com)
+* [Testing Custom React Hooks with React Testing Library](https://react-hooks-testing-library.com/) (react-hooks-testing-library.com)
+* [Advanced Custom Hook Patterns](https://blog.logrocket.com/create-your-own-custom-react-hooks/) (logrocket.com)
+* [Custom Hook for Local Storage Management](https://usehooks.com/useLocalStorage/) (usehooks.com)
 
 ## Framework Theme
 
@@ -35,6 +43,10 @@
 
 * [Building a Theme](https://www.gatsbyjs.org/tutorial/building-a-theme/) (gatsbyjs.org)
 * [What is Tailwind CSS and How Can I Add it to my Website or React App?](https://www.freecodecamp.org/news/what-is-tailwind-css-and-how-can-i-add-it-to-my-website-or-react-app/) (freecodecamp.org)
+* [Creating a Design System with Tailwind CSS](https://www.smashingmagazine.com/2020/05/design-system-tailwindcss/) (smashingmagazine.com)
+* [Building Responsive Layouts with Tailwind CSS](https://tailwindcss.com/docs/responsive-design) (tailwindcss.com)
+* [Custom Theming and Dark Mode with Tailwind CSS](https://tailwindcss.com/docs/dark-mode) (tailwindcss.com)
+* [Component Variants with Tailwind CSS and React](https://www.youtube.com/watch?v=0-jzSureq8s) (youtube.com)
 
 ### Inspiration
 
@@ -49,6 +61,11 @@
 ### Tutorials
 
 * [How to Use Pure CSS to Create a Beautiful Loading Animation for your App](https://www.freecodecamp.org/news/how-to-use-css-to-create-a-beautiful-loading-animation-for-your-app/) (freecodecamp.org)
+* [CSS Keyframe Animations from Scratch](https://css-tricks.com/almanac/properties/a/animation/) (css-tricks.com)
+* [Creating Smooth CSS Transitions and Transforms](https://www.joshwcomeau.com/animation/css-transitions/) (joshwcomeau.com)
+* [Building a CSS Animation Library with SASS Variables](https://scotch.io/tutorials/getting-started-with-sass) (scotch.io)
+* [Performance Optimization for CSS Animations](https://developers.google.com/web/fundamentals/design-and-ux/animations/animations-and-performance) (developers.google.com)
+* [Creating Micro-interactions with CSS](https://tympanus.net/codrops/2019/06/04/inspirational-websites-roundup-23/) (codrops.com)
 
 ### Inspiration
 
@@ -66,6 +83,10 @@
 
 * [What are Github Actions and How Can You Automate Tests and Slack Notifications?](https://www.freecodecamp.org/news/what-are-github-actions-and-how-can-you-automate-tests-and-slack-notifications/) (freecodecamp.org)
 * [Create a New Github Action to Automate Code Tasks with Javascript](https://egghead.io/playlists/create-a-new-github-action-to-automate-code-tasks-with-javascript-f1e9?af=atzgap) (egghead.io)
+* [GitHub Actions for Node.js Projects](https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-nodejs) (github.com)
+* [Creating Docker Container Actions](https://docs.github.com/en/actions/creating-actions/creating-a-docker-container-action) (github.com)
+* [Publishing Actions to GitHub Marketplace](https://docs.github.com/en/actions/creating-actions/publishing-actions-in-github-marketplace) (github.com)
+* [Advanced GitHub Actions Workflows and Strategies](https://github.blog/2021-11-18-7-advanced-workflow-automation-features-with-github-actions/) (github.com)
 
 ### Inspiration
 
@@ -84,6 +105,10 @@ Know of any good examples? Submit a Pull Request!
 * [MDX: Next.js](https://mdxjs.com/getting-started/next) (mdxjs.com)
 * [Use MDX in Next.js to Dynamically Create Pages for a Blog](https://youtu.be/1-1ZLAHpa2U) (youtube.com)
 * [Next.js with Headless WordPress - GraphQL Queries with WPGraphQL & Deploy to Netlify](https://youtu.be/X8fY011u0tE) (youtube.com)
+* [Creating a CLI Tool to Generate Next.js Boilerplate](https://blog.logrocket.com/creating-command-line-interface-node-js/) (logrocket.com)
+* [Setting up ESLint and Prettier in Next.js](https://paulintrognon.fr/blog/typescript-prettier-eslint-next-js) (paulintrognon.fr)
+* [Configuring Absolute Imports and Module Path Mapping](https://nextjs.org/docs/advanced-features/module-path-mapping) (nextjs.org)
+* [Building Reusable Next.js Components](https://www.smashingmagazine.com/2021/06/build-blog-nextjs-mdx/) (smashingmagazine.com)
 
 ### Inspiration
 
