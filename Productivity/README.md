@@ -48,7 +48,11 @@
 * [Create a bookmark manager app using FaunaDB and Netlify](https://dev.to/myogeshchavan97/create-a-bookmark-manager-app-using-faunadb-and-netlify-serverless-functions-4cp0) (dev.to)
 
 ### Inspiration
-Know of any good examples? Submit a Pull Request!
+
+* [Pocket](https://getpocket.com/) (getpocket.com) - Popular bookmark and article saving service
+* [Raindrop.io](https://raindrop.io/) (raindrop.io) - Beautiful bookmark manager with collections
+* [Pinboard](https://pinboard.in/) (pinboard.in) - Simple, fast bookmarking service
+* [Bookmarks.dev](https://www.bookmarks.dev/) (bookmarks.dev) - Developer-focused bookmark manager
 
 ## Budget Manager
 
@@ -82,7 +86,11 @@ Know of any good examples? Submit a Pull Request!
 * [Creating Social Habit Sharing Features](https://docs.expo.dev/versions/latest/sdk/sharing/) (expo.dev)
 
 ### Inspiration
-Know of any good examples? Submit a Pull Request!
+
+* [Habitica](https://habitica.com/) (habitica.com) - Gamified habit tracking with RPG elements
+* [Streaks](https://streaksapp.com/) (streaksapp.com) - Simple habit tracking focused on streaks
+* [Way of Life](https://wayoflifeapp.com/) (wayoflifeapp.com) - Color-coded habit tracking
+* [Loop Habit Tracker](https://github.com/iSoron/uhabits) (github.com) - Open-source habit tracker
 
 ## Shopping List
 

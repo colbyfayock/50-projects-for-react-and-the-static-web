@@ -1,5 +1,14 @@
 # Business### Tutorials
-*### Tutorials
+* [Create your startup's website on the Jamstack with Gatsby.js, TakeShape, and Netlify](https://www.takeshape.io/articles/create-your-startups-website-on-the-jamstack-with-gatsby-js-takeshape-and-netlify/) (takeshape.io)
+
+### Inspiration
+
+* [Stripe](https://stripe.com/) (stripe.com) - Clean, professional fintech marketing site
+* [Linear](https://linear.app/) (linear.app) - Modern SaaS marketing website with great design
+* [Vercel](https://vercel.com/) (vercel.com) - Developer-focused marketing site with excellent UX
+* [Framer](https://www.framer.com/) (framer.com) - Creative marketing website showcasing product features
+
+## Conference Schedule# Tutorials
 * [Create Massive Random Data Using faker.js](https://medium.com/nerd-for-tech/create-massive-random-data-using-faker-js-f47909f6fab5) (medium.com)
 * [Getting Started With Faker.js: A Developer's Guide](https://www.testim.io/blog/getting-started-with-faker-js/) (testim.io)
 * [How to Generate Fake Data in Javascript Using Faker.js](https://www.youtube.com/watch?v=SeHT0ee4waU) (youtube.com)
@@ -33,6 +42,13 @@
 * [Create Massive Random Data Using faker.js](https://medium.com/nerd-for-tech/create-massive-random-data-using-faker-js-f47909f6fab5) (medium.com)
 * [Getting Started With Faker.js: A Developer’s Guide](https://www.testim.io/blog/getting-started-with-faker-js/) (testim.io)
 * [How to Generate Fake Data in Javascript Using Faker.js](https://www.youtube.com/watch?v=SeHT0ee4waU) (youtube.com)
+
+### Inspiration
+
+* [Google I/O Schedule](https://events.google.com/io/) (events.google.com) - Professional conference scheduling interface
+* [React Conf](https://conf.reactjs.org/) (conf.reactjs.org) - Clean conference website with schedule features
+* [JSConf Schedule](https://jsconf.com/) (jsconf.com) - Well-organized conference schedule presentation
+* [Eventbrite](https://www.eventbrite.com/) (eventbrite.com) - Comprehensive event scheduling platform
 
 ## Ecommerce Store
 

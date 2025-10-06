@@ -15,6 +15,11 @@
 
 ### Inspiration
 
+* [Brittany Chiang's Portfolio](https://brittanychiang.com/) (brittanychiang.com) - Clean, interactive developer portfolio with smooth animations
+* [Josh Comeau's Portfolio](https://www.joshwcomeau.com/) (joshwcomeau.com) - Modern React developer portfolio with excellent UX
+* [Sarah Drasner's Site](https://sarah.dev/) (sarah.dev) - Creative developer portfolio showcasing technical skills
+* [Addy Osmani's Resume](https://addyosmani.com/) (addyosmani.com) - Professional developer resume website with performance focus
+
 ## Blog
 
 ### Toolbox
@@ -60,6 +65,11 @@
 
 ### Inspiration
 
+* [Todoist](https://todoist.com/) (todoist.com) - Professional goal and task management with clean UI
+* [Notion Goals Template](https://www.notion.so/templates/goal-tracker) (notion.so) - Comprehensive goal tracking system
+* [Habitica](https://habitica.com/) (habitica.com) - Gamified goal and habit tracking application
+* [Strava Goals](https://www.strava.com/) (strava.com) - Fitness goal tracking with social features
+
 ## Project Tracker
 
 ### Toolbox 
@@ -75,6 +85,13 @@
 
 ### Inspiration
 * [Jira Clone with with React/Babel (Client), and Node/TypeScript (API)](https://github.com/oldboyxx/jira_clone) (github.com)
+
+### Inspiration
+
+* [Linear](https://linear.app/) (linear.app) - Modern project management with excellent design
+* [Monday.com](https://monday.com/) (monday.com) - Comprehensive project tracking platform
+* [Asana](https://asana.com/) (asana.com) - Professional project management interface
+* [GitHub Projects](https://github.com/features/project-management/) (github.com) - Developer-focused project tracking
 
 ## Newsletter
 
@@ -93,6 +110,10 @@
 
 ### Inspiration
 
+* [ConvertKit](https://convertkit.com/) (convertkit.com) - Professional email marketing platform
+* [Substack](https://substack.com/) (substack.com) - Newsletter platform with clean, readable design
+* [Buttondown](https://buttondown.email/) (buttondown.email) - Minimal newsletter service
+* [Ghost Newsletter](https://ghost.org/newsletter/) (ghost.org) - Professional newsletter and publishing platform
 
 ---
 

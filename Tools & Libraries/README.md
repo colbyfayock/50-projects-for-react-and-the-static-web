@@ -15,6 +15,13 @@
 * [Component Testing with Storybook Test Runner](https://storybook.js.org/docs/react/writing-tests/test-runner) (storybook.js.org)
 * [Documenting Components with MDX in Storybook](https://storybook.js.org/docs/react/writing-docs/mdx) (storybook.js.org)
 
+### Inspiration
+
+* [Ant Design](https://ant.design/) (ant.design) - Comprehensive React UI library with excellent documentation
+* [Material-UI (MUI)](https://mui.com/) (mui.com) - Popular React component library following Material Design
+* [Chakra UI](https://chakra-ui.com/) (chakra-ui.com) - Modular and accessible component library
+* [React Bootstrap](https://react-bootstrap.github.io/) (react-bootstrap.github.io) - Bootstrap components for React
+
 ## Custom React Hook
 
 ### Toolbox
@@ -31,6 +38,13 @@
 * [Testing Custom React Hooks with React Testing Library](https://react-hooks-testing-library.com/) (react-hooks-testing-library.com)
 * [Advanced Custom Hook Patterns](https://blog.logrocket.com/create-your-own-custom-react-hooks/) (logrocket.com)
 * [Custom Hook for Local Storage Management](https://usehooks.com/useLocalStorage/) (usehooks.com)
+
+### Inspiration
+
+* [useHooks.com](https://usehooks.com/) (usehooks.com) - Collection of easy-to-understand React Hook recipes
+* [React Use](https://github.com/streamich/react-use) (github.com) - Essential React Hooks library
+* [Ahooks](https://ahooks.js.org/) (ahooks.js.org) - High-quality & reliable React Hooks library
+* [Beautiful React Hooks](https://github.com/beautifulinteractions/beautiful-react-hooks) (github.com) - Collection of beautiful React hooks
 
 ## Framework Theme
 
@@ -90,7 +104,10 @@
 
 ### Inspiration
 
-Know of any good examples? Submit a Pull Request!
+* [GitHub Actions Marketplace](https://github.com/marketplace?type=actions) (github.com) - Official marketplace with thousands of actions
+* [Semantic Release Action](https://github.com/semantic-release/semantic-release) (github.com) - Popular automated release action
+* [Deploy to Netlify Action](https://github.com/marketplace/actions/deploy-to-netlify) (github.com) - Deployment automation example
+* [Lighthouse CI Action](https://github.com/treosh/lighthouse-ci-action) (github.com) - Performance testing automation
 
 ## Framework Starter
 
